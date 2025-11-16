@@ -1,0 +1,10 @@
+<div class="toolbar">
+  <label for="model">Choose model:</label>
+  <select id="model" [value]="selectedKey" (change)="onModelChange($any($event.target).value)">
+    <option *ngFor="let m of models" [value]="m.key">{{ m.label }}</option>
+  </select>
+</div>
+
+<div class="viewer">
+  <div #viewportDiv class="viewport-host"></div>
+</div>

@@ -1,0 +1,19 @@
+:host {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+  .toolbar {
+    padding: 8px;
+    background: #f4f6f8;
+    border-bottom: 1px solid #e1e5ea;
+  }
+  .viewer {
+    flex: 1;
+    position: relative;
+  }
+  canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
